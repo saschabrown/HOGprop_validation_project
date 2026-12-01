@@ -1,0 +1,14 @@
+# Stage 03 alignment environment (MAFFT_align_HOGs.ipynb).
+# Install inside the repository: see software/mafft/README.md.
+# After the first install, pin exact versions with:
+#   conda env export -p software/mafft/env --no-builds > environments/stage03_mafft.lock.yml
+name: stage03_mafft
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  - python=3.12
+  - mafft
+  - jupyterlab
+  - ipykernel
+  - nbconvert

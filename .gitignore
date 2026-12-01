@@ -30,3 +30,6 @@ __pycache__/
 # Per-stage run data and reports
 /analysis/*/data/
 /analysis/*/results/
+
+# Stage 03 MAFFT Conda environment (executables)
+/software/mafft/env/
