@@ -33,3 +33,6 @@ __pycache__/
 
 # Stage 03 MAFFT Conda environment (executables)
 /software/mafft/env/
+
+# Stage 03 IQ-TREE Conda environment (executables)
+/software/iqtree/env/

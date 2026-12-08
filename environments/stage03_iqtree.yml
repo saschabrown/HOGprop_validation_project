@@ -1,0 +1,13 @@
+# Stage 03 branch-length environment (make_iqtree_commands.py, job_iqtree.sh).
+# IQ-TREE 3.1.4 is the version the reference run used (positional_orthology / Fastoma_v1).
+# Install inside the repository, as for MAFFT:
+#   conda env create -p software/iqtree/env -f environments/stage03_iqtree.yml
+# After the first install, pin exact versions with:
+#   conda env export -p software/iqtree/env --no-builds > environments/stage03_iqtree.lock.yml
+name: stage03_iqtree
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  - python=3.12
+  - iqtree=3.1.4
